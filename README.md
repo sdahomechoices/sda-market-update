@@ -1,3 +1,5 @@
+Consolidado en sdahomechoices/sdahc-reports. No continuar trabajo aquí El repositorio consolidado requiere acceso autorizado.
+
 # SDA Market Update
 
 Quarterly 5-page complement to the [SDA Market Report 2026](../ndis-python-v2) —
